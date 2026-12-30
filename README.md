@@ -6,7 +6,7 @@ This repository contains the infrastructure only. You supply the container image
 
 ## Architecture
 
-![Architecture diagram](ecs-fargate-nodejs-app.svg)
+![Architecture diagram](docs/images/ecs-fargate-nodejs-app.svg)
 
 ### What gets created
 
