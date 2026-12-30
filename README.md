@@ -4,11 +4,9 @@ Terraform configuration that runs a containerized Node.js app on Amazon ECS with
 
 This repository contains the infrastructure only. You supply the container image.
 
-![Sample app served through the load balancer](images/nodejsapp.png)
-
 ## Architecture
 
-![Architecture diagram](docs/ecs-fargate-nodejs-app.drawio)
+![Architecture diagram](ecs-fargate-nodejs-app.svg)
 
 ### What gets created
 
